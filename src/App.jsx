@@ -951,7 +951,7 @@ function About() {
               style={{ fontFamily: 'var(--mono)', fontSize: 15, color: 'var(--text-2)', textDecoration: 'none', letterSpacing: '0.04em' }}>
               GitHub ↗
             </a>
-            <a href="https://www.linkedin.com/in/ronak-panchal-" target="_blank" rel="noreferrer"
+            <a href="https://www.linkedin.com/in/ronpanchal" target="_blank" rel="noreferrer"
               style={{ fontFamily: 'var(--mono)', fontSize: 15, color: 'var(--text-2)', textDecoration: 'none', letterSpacing: '0.04em' }}>
               LinkedIn ↗
             </a>
@@ -1063,7 +1063,7 @@ function Contact() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <ContactLink href="mailto:rnpanchal126@gmail.com" label="Email me" sub="rnpanchal126@gmail.com ↗" />
             <ContactLink href="https://github.com/rpanchal126" label="GitHub" sub="github.com/rpanchal126 ↗" external />
-            <ContactLink href="https://www.linkedin.com/in/ronak-panchal-" label="LinkedIn" sub="linkedin.com/in/ronak-panchal ↗" external />
+            <ContactLink href="https://www.linkedin.com/in/ronpanchal" label="LinkedIn" sub="linkedin.com/in/ronak-panchal ↗" external />
             <ContactLink href="/Ronak_Panchal_Resume.pdf" label="Resume" sub="Download PDF ↗" download />
           </div>
         </div>
