@@ -137,7 +137,9 @@ const PROJECTS = [
     desc: 'A local AI assistant that runs entirely on your machine. No cloud, no subscriptions, no data leaving your device. Fetch can see your files, read documents, and answer questions — powered by Llama 3.2 via Ollama. Ships as a native Mac app.',
     tags: ['Python', 'FastAPI', 'LangChain', 'ChromaDB', 'React', 'Electron', 'Ollama'],
     github: 'https://github.com/rpanchal126/fetch',
-    images: [],
+    images: [
+      { src: '/Fetchss.png', alt: 'Fetch local AI desktop assistant UI', label: 'App UI', main: true },
+    ],
     detail: {
       problem: 'AI assistants require cloud access, subscriptions, and send your data to external servers. There is no privacy-first alternative that works like a real desktop app.',
       solution: 'Fetch runs a local LLM (Llama 3.2 3B) via Ollama on your machine. A LangChain agent with real filesystem tools lets it list files, read documents, and search your computer. FastAPI serves as a headless backend. React + Electron delivers a native desktop experience with five themes and a rainbow draw-on splash animation.',
